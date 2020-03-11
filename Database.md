@@ -1,3 +1,9 @@
+### announceLog
+
+***
+
+**event** - The torrent event. Can be Start [2], Stop [3], Completed [1] or None [0]
+
 ### denyFromHosts
 
 ***
