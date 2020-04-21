@@ -1,16 +1,21 @@
-### announceLog
+### clientTorrents
 
 ***
 
-**event** - The torrent event. Can be Start [2], Stop [3], Completed [1] or None [0]
+**event** - The torrent event. Can be Start [2], Stop [3], Completed [1] or None [0].
 
-### denyFromHosts
+**announced** - The number of times the user has announced this torrent.
 
-***
+**completed** - The numer of times the user has completed this torrent.
 
-**begin** - The first IP address to be banned if specifying a network. The IP to be banned if specifying a host.
+**downloaded** - How many bytes has the user downloaded from this torrent.
 
-**end** - The last IP address to be banned if specifying a network. The same IP as in the begin field to be banned if specifying a host.
+**left** - How many bytes are left to download.
+
+**uploaded** - How many bytes has the user uploaded for this torrent.
+
+**modifiedTime** - The last time (Unix timestamp) the record was updated (usually when the user announces the torrent)
+
 
 ### files
 
@@ -46,22 +51,12 @@
 
 **completed** - 0 if the user hasn't completed the torrent. 1 if the user has completed (has downloaded the torrent completely)
 
-**downloaded** - How many bytes has the user downloaded from this torrent.
 
-**left** - How many bytes are left to download.
-
-**uploaded** - How many bytes has the user uploaded for this torrent.
-
-**modifiedTime** - The last time (Unix timestamp) the record was updated (usually when the user announces the torrent)
 
 ### user
 
 ***
 
 **canLeech** - 0 if the user can't leech (download the files inside the torrent). 1 if the user can. 
-
-**peersLimit** - The number of different computers the user is allowed to use simultaneously. The default is 0 (unlimited). 
-
-**torrentsLimit** - The number of simultaneous torrents the user is allowed to leech at the same time. The default is 0 (unlimited). 
 
 **torrentPass** - A unique identifier for the user. Each torrent that the user downloads will have the torrent_pass in the announce URL. The user will have the same torrent_pass in every torrent he/she downloads.
