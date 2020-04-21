@@ -32,39 +32,6 @@
 **modifiedTime** - The last time (Unix timestamp) the record was updated (usually when the user announces the torrent)
 
 
-### files
-
-***
-
-**fileId** - The torrent id (file id).
-
-**infoHash** - The torrent identifier (torrent hash).
-
-**leechers** - The current number of leechers for this torrent.
-
-**seeders** - The current number of seeders for this torrent.
-
-**completed** - The number of times the torrent was fully downloaded (completed download).
-
-**flags** - This field is used to communicate with the tracker. Usable values: 0 - No changes. 1 - Torrent should be deleted. 2 - Torrent was updated.
-
-**modifiedTime** - Modification time (unix timestamp). Time of last seeders/leechers/completed status update (Updated by Tracker). - Thanks to rmlr for this tip
-
-**createdTime** - Creation time (unix timestamp). Timestamp from when the hash/torrent was added (Created by the frontend).- Thanks to rmlr for this tip
-
-### filesUsers
-
-***
-
-**fileId** - The torrent identifier (torrent id).
-
-**userId** - The user identifier (user id).
-
-**active** - 0 if the user is not active on this torrent. 1 if it's active.
-
-**announced** - The number of times the user announced this torrent.
-
-**completed** - 0 if the user hasn't completed the torrent. 1 if the user has completed (has downloaded the torrent completely)
 
 
 
